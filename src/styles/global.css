@@ -156,6 +156,7 @@ a {
 }
 
 .gallery h2,
+.client-gallery h2,
 .reviews-preview h2 {
   margin: 0 0 0.75rem;
   font-size: clamp(1.8rem, 4vw, 2.4rem);
@@ -194,6 +195,11 @@ a {
   width: 100%;
   aspect-ratio: 4 / 3;
   object-fit: cover;
+}
+
+.client-gallery .gallery-item img {
+  aspect-ratio: 3 / 4;
+  object-position: center;
 }
 
 .bio-grid {
@@ -574,5 +580,9 @@ a {
   .gallery-grid,
   .faq-item-images {
     grid-template-columns: 1fr;
+  }
+
+  .client-gallery .gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }

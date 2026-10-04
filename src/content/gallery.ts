@@ -21,4 +21,27 @@ export const galleryImages = [
   },
 ] as const;
 
+export const clientSessionImages = [
+  {
+    src: "/images/gallery/session-floor-press.png",
+    alt: "Deb coaching a client through a floor press on a mat in the Silverdale studio",
+  },
+  {
+    src: "/images/gallery/session-squat.png",
+    alt: "Deb spotting a client during a barbell squat in the power rack",
+  },
+  {
+    src: "/images/gallery/session-bench.png",
+    alt: "Deb spotting a client during a bench press",
+  },
+  {
+    src: "/images/gallery/session-hinge.png",
+    alt: "Deb coaching a client's hip hinge form beside the cable machine",
+  },
+  {
+    src: "/images/gallery/session-together.png",
+    alt: "Deb and a client training together at the cable machine",
+  },
+] as const;
+
 export type GalleryImage = (typeof galleryImages)[number];

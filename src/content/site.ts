@@ -1,4 +1,4 @@
-import { galleryImages } from "./gallery";
+import { clientSessionImages, galleryImages } from "./gallery";
 
 export const site = {
   url: "https://elevatefitnessbydeb.com",
@@ -44,6 +44,12 @@ export const site = {
     intro:
       "Private, fully equipped studio space in Silverdale — strength training, cardio, TRX, and functional equipment for every fitness level.",
     images: galleryImages,
+  },
+  sessions: {
+    title: "Training sessions",
+    intro:
+      "One-on-one coaching in the Silverdale studio — strength work, form, and progress at every age.",
+    images: clientSessionImages,
   },
   email: "deb@elevatefitnessbydeb.com",
   social: {
