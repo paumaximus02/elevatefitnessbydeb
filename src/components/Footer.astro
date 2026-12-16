@@ -12,7 +12,12 @@ const socialLinks = [
 
 <footer class="site-footer">
   <div class="container footer-inner">
-    <p class="footer-brand">{site.name}</p>
+    <div class="footer-about">
+      <p class="footer-brand">{site.name}</p>
+      <p class="footer-tagline">
+        {site.location.city}, {site.location.region} · Seniors, postpartum, athletes &amp; beginners welcome
+      </p>
+    </div>
     {
       socialLinks.length > 0 && (
         <nav class="footer-social" aria-label="Social links">

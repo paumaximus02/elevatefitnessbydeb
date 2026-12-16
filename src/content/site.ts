@@ -5,6 +5,13 @@ export const site = {
   name: "Elevate Fitness by Deb",
   personName: "Debora De Cristofaro",
   tagline: "Everybody deserves to feel capable, confident, and pain-free",
+  heroSubline: "Personal trainer in Silverdale, Washington",
+  highlights: [
+    "15+ years experience",
+    "AFAA certified",
+    "Private studio",
+    "Free consultation",
+  ],
   description:
     "Personal training with Deb — over 15 years of experience helping seniors, athletes, postpartum moms, and everyone in between reach their goals.",
   location: {

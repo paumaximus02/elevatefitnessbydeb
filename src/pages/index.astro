@@ -11,7 +11,15 @@ import { site } from "../content/site";
       <div class="hero-content">
         <p class="eyebrow">Personal Fitness Coaching</p>
         <h1>{site.name}</h1>
+        <p class="hero-subline">{site.heroSubline}</p>
         <p class="hero-tagline">{site.tagline}</p>
+        <ul class="hero-highlights">
+          {
+            site.highlights.map((item) => (
+              <li>{item}</li>
+            ))
+          }
+        </ul>
         <a class="button button-primary" href="/contact">Get in Touch</a>
       </div>
       <figure class="hero-photo">
@@ -20,10 +28,12 @@ import { site } from "../content/site";
     </div>
   </section>
 
-  <section class="gallery section">
+  <section class="gallery section section--alt">
     <div class="container">
-      <h2>{site.gallery.title}</h2>
-      <p class="gallery-intro">{site.gallery.intro}</p>
+      <div class="section-header">
+        <h2>{site.gallery.title}</h2>
+        <p class="gallery-intro">{site.gallery.intro}</p>
+      </div>
       <ul class="gallery-grid">
         {
           site.gallery.images.map((image) => (
@@ -40,8 +50,10 @@ import { site } from "../content/site";
 
   <section class="gallery section client-gallery">
     <div class="container">
-      <h2>{site.sessions.title}</h2>
-      <p class="gallery-intro">{site.sessions.intro}</p>
+      <div class="section-header">
+        <h2>{site.sessions.title}</h2>
+        <p class="gallery-intro">{site.sessions.intro}</p>
+      </div>
       <ul class="gallery-grid">
         {
           site.sessions.images.map((image) => (
@@ -56,7 +68,7 @@ import { site } from "../content/site";
     </div>
   </section>
 
-  <section class="bio section">
+  <section class="bio section section--alt">
     <div class="container bio-grid">
       <div>
         <h2>About Deb</h2>
@@ -77,10 +89,12 @@ import { site } from "../content/site";
 
   <section class="reviews-preview section" id="client-reviews">
     <div class="container">
-      <h2>What clients say</h2>
-      <p class="gallery-intro">
-        Google reviews from people who train with Deb.
-      </p>
+      <div class="section-header">
+        <h2>What clients say</h2>
+        <p class="gallery-intro">
+          Google reviews from people who train with Deb.
+        </p>
+      </div>
       <div class="review-grid">
         {
           reviews.map((review) => (
