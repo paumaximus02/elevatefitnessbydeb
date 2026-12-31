@@ -19,6 +19,10 @@ export const galleryImages = [
     src: "/images/gallery/studio-cardio.jpg",
     alt: "Cardio and strength equipment including air bike and leg press in the studio",
   },
+  {
+    src: "/images/gallery/studio-leg-extension.jpg",
+    alt: "Leg extension machine with a padded bench and weight plates in the Silverdale training studio",
+  },
 ] as const;
 
 export const clientSessionImages = [
@@ -41,6 +45,10 @@ export const clientSessionImages = [
   {
     src: "/images/gallery/session-together.png",
     alt: "Deb and a client training together at the cable machine",
+  },
+  {
+    src: "/images/gallery/session-dumbbell-press.png",
+    alt: "Deb spotting a client during a dumbbell bench press in the Silverdale studio",
   },
 ] as const;
 

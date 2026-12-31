@@ -68,26 +68,7 @@ import { site } from "../content/site";
     </div>
   </section>
 
-  <section class="bio section section--alt">
-    <div class="container bio-grid">
-      <div>
-        <h2>About Deb</h2>
-        {
-          site.bio.map((paragraph) => (
-            <p class="bio-text">{paragraph}</p>
-          ))
-        }
-      </div>
-      <aside class="bio-card">
-        <h3>{site.cta.title}</h3>
-        <p>{site.cta.text}</p>
-        <a class="button button-secondary" href="/contact/">{site.cta.button}</a>
-        <p class="bio-card-link"><a href="#client-reviews">Read client reviews</a></p>
-      </aside>
-    </div>
-  </section>
-
-  <section class="reviews-preview section" id="client-reviews">
+  <section class="reviews-preview section section--alt" id="client-reviews">
     <div class="container">
       <div class="section-header">
         <h2>What clients say</h2>
